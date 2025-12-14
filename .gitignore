@@ -1,0 +1,22 @@
+# Eclipse Workspace/Project Files
+.metadata/
+.settings/
+.classpath
+.project
+*.log
+
+# Maven/Gradle Build Outputs
+/target/
+/build/
+
+# Package Files
+*.jar
+*.war
+*.zip
+*.tar
+*.gz
+
+# IDE-specific directories and files (Spring Tool Suite/VS Code related)
+.idea/
+.vscode/
+# Add more as needed based on your specific setup
